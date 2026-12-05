@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laboratorio Web HTML5 y CSS3</title>
+<link rel="stylesheet" href="misestilos.css">
+</head>
+<body>
+<header>
+<h1>Panaderia Nuevaibague</h1>
+<img src="Imagenes/panaderia.jpg" alt="Panadería Nuevaibague">
+</header>
+<nav>
+    <a href="promociones.html"><button type="button">Promociones</button></a>
+    <a href="nuestros productos.html"><button type="button">Nuestros productos</button></a>
+    <a href="sobre nosotros.html"><button type="button">Sobre nosotros</button></a>
+
+</nav>
+<div class="contenedor-flex">
+<main>
+<article>
+<h2>Pan recien horneado todos los dias</h2>
+<p>En Panaderia Nuevaibague elaboramos diariamente pan fresco, 
+   suave y delicioso, utilizando ingredientes de calidad para 
+   ofrecer a nuestros clientes el mejor sabor y una experiencia 
+   única en cada bocado <mark>¡Ven a disfrutarlos!</mark></p>
+<footer><small>Calidad y frescura en cada horneada</small></footer>
+</article>
+<article>
+<h2>Nuestros productos especiales</h2>
+<p>Contamos con una gran variedad de productos como croissants, 
+   pasteles, galletas, panes dulces y salados. Cada producto es 
+   preparado con dedicación, amor y los mejores ingredientes para 
+   endulzar tus días </p>
+<footer><small>Elaborados con amor para ti</small></footer>
+</article>
+</main>
+<aside>
+<h2>¡Registrate!</h2>
+<form action="#" method="post">
+<div class="campo-form">
+<label for="txtNombre">Nombre:</label>
+<input type="text" id="txtNombre" name="txtNombre" required>
+</div>
+<div class="campo-form">
+<label for="miEmail">Correo:</label>
+<input type="email" id="miEmail" name="miEmail" placeholder="Ingrese email" required>
+</div>
+<div class="campo-form">
+<label for="fecha">Fecha de Visita:</label>
+<input type="date" id="fecha" name="fecha" required>
+</div>
+<button type="submit">Enviar</button>
+</form>
+</aside>
+</div>
+<footer>
+<p>Panadería Nuevaibague "El placer de disfrutar un pan 
+   recién horneado". ¡Gracias por visitarnos!</p>
+</footer>
+</body>
+</html>
